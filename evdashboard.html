@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVDashboard | Clean energy permit dashboard | Platanus Labs LLP</title>
+    <meta name="description" content="EVDashboard maps solar, EV charger and heat pump permits in Bellingham, Massachusetts, with filters, trends and a weekly automatic refresh.">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="css/site.css?v=20261214c">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Platanus Labs home">
+            <img src="assets/logo-mark.png" alt="" width="40" height="38">
+            <span class="brand-name">Platanus <span>Labs</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="has-menu">
+                    <button class="menu-button" type="button" aria-expanded="false" aria-controls="products-menu" class="is-current">Products<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <ul class="submenu" id="products-menu">
+                        <li><a href="soilsense.html"><strong>SoilSense</strong><span>Handheld soil analyser</span></a></li><li><a href="fieldunit.html"><strong>SoilSense FieldUnit</strong><span>Solar soil and weather station</span></a></li><li><a href="safepulse.html"><strong>SafePulse</strong><span>Fall alert wearable and hub</span></a></li><li><a href="evdashboard.html" aria-current="page"><strong>EVDashboard</strong><span>Clean energy permit dashboard</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="services.html">Services</a></li>
+                <li><a class="nav-cta" href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<section class="hero">
+    <div class="container hero-grid">
+        <div>
+            <p class="crumbs"><a href="index.html">Home</a> / EVDashboard</p>
+            <span class="eyebrow">Clean energy</span>
+            <h1>See clean energy adoption, street by street</h1>
+            <p class="lead">EVDashboard turns public building permits into a live map and trends for solar panels, EV chargers and heat pumps. It was built for Bellingham, Massachusetts, and refreshes itself every week.</p>
+            <div class="btn-row"><a class="btn btn-primary" href="https://kezinb.github.io/Bellingham-Clean-Energy-Permit-Dashboard/" target="_blank" rel="noopener">Open the live dashboard</a><a class="btn btn-ghost" href="downloads/evdashboard-product-sheet.pdf" download>Product sheet (PDF)</a><a class="btn btn-ghost" href="#features">What it shows</a></div>
+        </div>
+        <div class="hero-art">
+            <picture><source srcset="assets/illustrations/evdashboard-hero.svg" media="(prefers-reduced-motion: reduce)"><img src="assets/illustrations/evdashboard-hero-animated.svg" alt="Illustration of a town map with coloured permit pins and a dashboard card with monthly bars" width="800" height="560"></picture>
+        </div>
+    </div>
+</section>
+
+<section class="section section-tint">
+    <div class="container grid-2">
+        <div>
+            <span class="eyebrow">The problem</span>
+            <h2>Counting installations door to door is slow</h2>
+            <p>Towns and planners want to know where homes are adopting solar, EV charging and heat pumps, but surveys are slow, expensive and quickly out of date.</p>
+        </div>
+        <div>
+            <span class="eyebrow">Our answer</span>
+            <h2>Use the permits the town already publishes</h2>
+            <p>Most installations need a building or electrical permit. EVDashboard collects those public records, sorts them into the three technologies and places them on a map, without anyone leaving the office.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="features">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">What it shows</span>
+            <h2>One page to explore every permit</h2>
+        </div>
+        <div class="grid-3"><article class="card"><div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></div><h3>Interactive map</h3><p>Every located permit on a street or satellite map, coloured by technology, with the town boundary.</p></article><article class="card"><div class="icon clay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg></div><h3>Filters and search</h3><p>Filter by technology and date range, or search by address, installer or description.</p></article><article class="card"><div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></div><h3>Trends and context</h3><p>Monthly trends and breakdowns by property type, building age and assessed value.</p></article><article class="card"><div class="icon clay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Equity view</h3><p>Environmental justice areas on the map, to see whether adoption is reaching every neighbourhood.</p></article><article class="card"><div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg></div><h3>Export</h3><p>Download the filtered permits as a spreadsheet file for further analysis.</p></article><article class="card"><div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Works on any screen</h3><p>A light static site that loads on phones, tablets and desktops without special software.</p></article></div>
+    </div>
+</section>
+
+<section class="section section-forest">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">How it stays current</span>
+            <h2>Refreshed automatically every week</h2>
+        </div>
+        <ol class="steps"><li><h3>Collect</h3><p>Every week the public permit records are collected automatically.</p></li><li><h3>Classify</h3><p>Each permit is sorted into solar, EV charger or heat pump from its description.</p></li><li><h3>Locate</h3><p>Addresses are placed on the map and linked to property records.</p></li><li><h3>Check and publish</h3><p>Automatic checks stop a faulty update from going live; good data is published straight away.</p></li></ol>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container grid-2">
+        <div>
+            <span class="eyebrow">Read it honestly</span>
+            <h2>What the numbers mean</h2>
+            <ul class="checks"><li><span>A permit shows the intention to install; it does not prove the work was completed</span></li><li><span>Technologies are recognised from permit wording, so a few permits may be missed or misread</span></li><li><span>One installation can need more than one permit, so counts are of permits, not systems</span></li></ul>
+        </div>
+        <div>
+            <span class="eyebrow">Status</span>
+            <h2>Live</h2>
+            <div class="status"><span class="status-dot ">Live and updating</span><p>EVDashboard is live and covers more than 2,000 clean energy permits in Bellingham, Massachusetts, from 2006 onwards. The same approach can be set up for other towns that publish their permits.</p></div>
+            <div class="btn-row"><a class="btn btn-primary" href="https://kezinb.github.io/Bellingham-Clean-Energy-Permit-Dashboard/" target="_blank" rel="noopener">Open the live dashboard</a></div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-forest" id="contact">
+    <div class="container">
+        <div class="contact-card">
+            <div>
+                <span class="eyebrow">Contact</span>
+                <h2>Have a problem in the field that needs a device or a dashboard?</h2>
+                <p>Tell us what you need to measure, track or alert on. We will reply with how we would approach it, what a first prototype could look like and what it would take.</p>
+            </div>
+            <div class="contact-lines">
+                <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email address to be added</span></div>
+                <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Phone number to be added</span></div>
+                <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Kerala, India</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand">
+                    <img src="assets/logo-mark.png" alt="" width="36" height="34">
+                    <strong>Platanus Labs LLP</strong>
+                </div>
+                <p>Electronics, firmware and data tools for agriculture, assisted living and clean energy.</p>
+                <p class="footer-incubation">Incubated at K-AgTech LaunchPad, College of Agriculture, Vellayani, with a satellite centre at MBCET, Thiruvananthapuram.</p>
+            </div>
+            <div>
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="soilsense.html">SoilSense</a></li>
+                    <li><a href="fieldunit.html">SoilSense FieldUnit</a></li>
+                    <li><a href="safepulse.html">SafePulse</a></li>
+                    <li><a href="evdashboard.html">EVDashboard</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="index.html#what-we-do">What we do</a></li>
+                    <li><a href="index.html#how-we-work">How we work</a></li>
+                    <li><a href="index.html#incubation">Incubation</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-base">
+            <span>&copy; <span id="year">2026</span> Platanus Labs LLP. All rights reserved.</span>
+            <span>Kerala, India</span>
+        </div>
+    </div>
+</footer>
+<script src="js/site.js?v=20261214c"></script>
+</body>
+</html>

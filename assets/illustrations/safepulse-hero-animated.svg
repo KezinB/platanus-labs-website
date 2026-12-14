@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d">
+  <title id="t">(Animated) SafePulse wearable, home hub and SMS alert</title>
+  <desc id="d">A wrist wearable with a fall sensor and SOS button sends a signal to a home hub. The hub sends an SMS alert with a map location to a mobile phone.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F4EE"/>
+      <stop offset="1" stop-color="#EFE8DE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F3D9C4"/>
+      <stop offset="1" stop-color="#F3D9C4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#8A5A3B" opacity="0.10"/>
+    </pattern>
+    <linearGradient id="strap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2B6339"/>
+      <stop offset="0.5" stop-color="#3E7C59"/>
+      <stop offset="1" stop-color="#2B6339"/>
+    </linearGradient>
+    <linearGradient id="strapBack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1A3F25"/>
+      <stop offset="1" stop-color="#22502F"/>
+    </linearGradient>
+    <linearGradient id="pod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4EAE5"/>
+    </linearGradient>
+    <linearGradient id="podFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#244F31"/>
+      <stop offset="1" stop-color="#173A22"/>
+    </linearGradient>
+    <linearGradient id="hub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6ECE7"/>
+    </linearGradient>
+    <linearGradient id="hubTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7FAF7"/>
+      <stop offset="1" stop-color="#DCE4DE"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A3530"/>
+      <stop offset="1" stop-color="#151C18"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dy="16" result="b"/>
+      <feFlood flood-color="#5C3B26" flood-opacity="0.20"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="6" result="b"/>
+      <feFlood flood-color="#5C3B26" flood-opacity="0.14"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="800" height="560" rx="28"/></clipPath>
+    <clipPath id="screenClip"><rect x="12" y="16" width="156" height="300" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="800" height="560" fill="url(#bg)"/>
+    <rect width="800" height="560" fill="url(#dots)"/>
+    <circle cx="250" cy="300" r="250" fill="url(#glow)"/>
+
+    <!-- floor plane hint -->
+    <ellipse cx="250" cy="470" rx="190" ry="26" fill="#5C3B26" opacity="0.08"/>
+
+    <!-- wearable -->
+    <g transform="translate(250 300)">
+      <!-- back of strap (loop) -->
+      <path d="M-62 -132 C-118 -110 -128 110 -62 132 L62 132 C128 110 118 -110 62 -132 Z" fill="none" stroke="url(#strapBack)" stroke-width="40"/>
+      <!-- front strap -->
+      <rect x="-58" y="-168" width="116" height="336" rx="40" fill="url(#strap)" filter="url(#shadow)"/>
+      <g fill="#1F4D2B" opacity="0.5">
+        <circle cx="0" cy="118" r="5"/><circle cx="0" cy="138" r="5"/><circle cx="0" cy="98" r="5"/>
+      </g>
+      <!-- pod -->
+      <g filter="url(#shadow)">
+        <rect x="-82" y="-82" width="164" height="164" rx="44" fill="url(#pod)"/>
+        <rect x="-70" y="-70" width="140" height="140" rx="36" fill="url(#podFace)"/>
+        <rect x="-70" y="-70" width="140" height="140" rx="36" fill="url(#gloss)"/>
+        <!-- status ring -->
+        <circle cx="0" cy="-8" r="34" fill="none" stroke="#2F6A3D" stroke-width="8"/>
+        <path d="M0 -42 A34 34 0 0 1 29.4 9" fill="none" stroke="#7FB069" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 0 -8" to="360 0 -8" dur="4s" repeatCount="indefinite"/></path>
+        <circle cx="0" cy="-8" r="10" fill="#7FB069"/>
+        <!-- SOS key -->
+        <rect x="-26" y="38" width="52" height="20" rx="10" fill="#C2703D"/>
+        <text x="0" y="53" text-anchor="middle" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="1">SOS</text>
+      </g>
+      <!-- side button -->
+      <rect x="80" y="-22" width="10" height="34" rx="5" fill="#C9D3CC"/>
+    </g>
+
+    <!-- signal from wearable to hub -->
+    <g transform="translate(-14 0)" fill="none" stroke="#C2703D" stroke-linecap="round" stroke-width="4">
+      <path d="M354 262 a22 22 0 0 1 18 18" opacity="0.95"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.5s" begin="0s" repeatCount="indefinite"/></path>
+      <path d="M352 248 a42 42 0 0 1 38 38" opacity="0.65"><animate attributeName="opacity" values="0.1;0.85;0.1" dur="1.5s" begin="0.25s" repeatCount="indefinite"/></path>
+      <path d="M352 228 a62 62 0 0 1 58 58" opacity="0.38"><animate attributeName="opacity" values="0.05;0.6;0.05" dur="1.5s" begin="0.5s" repeatCount="indefinite"/></path>
+    </g>
+
+    <!-- wall section with wall-mounted hub -->
+    <g>
+      <rect x="390" y="150" width="150" height="250" rx="14" fill="#FBF8F3" stroke="#E4DACD" stroke-width="2"/>
+      <rect x="390" y="372" width="150" height="28" rx="0" fill="#EADFD1"/>
+      <path d="M390 372 H540" stroke="#DCCFBF" stroke-width="2"/>
+    </g>
+    <g transform="translate(410 196)" filter="url(#shadow)">
+      <!-- side thickness -->
+      <rect x="8" y="6" width="110" height="150" rx="22" fill="#C9D3CC"/>
+      <!-- front -->
+      <rect x="0" y="0" width="110" height="150" rx="22" fill="url(#hub)"/>
+      <rect x="0" y="0" width="110" height="150" rx="22" fill="url(#gloss)"/>
+      <rect x="1" y="1" width="108" height="148" rx="21" fill="none" stroke="#D5DED3" stroke-width="2"/>
+      <!-- status ring -->
+      <circle cx="55" cy="54" r="26" fill="#F1F5F1" stroke="#E2E9E3" stroke-width="2"/>
+      <circle cx="55" cy="54" r="17" fill="none" stroke="#7FB069" stroke-opacity="0.35" stroke-width="5"/>
+      <circle cx="55" cy="54" r="9" fill="#7FB069"><animate attributeName="r" values="8;11;8" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="55" cy="54" r="17" fill="none" stroke="#7FB069" stroke-width="2.5" opacity="0"><animate attributeName="r" values="17;32" dur="1.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle>
+      <!-- status lines -->
+      <rect x="25" y="96" width="60" height="8" rx="4" fill="#1F4D2B"/>
+      <rect x="33" y="110" width="44" height="7" rx="3.5" fill="#A9C8A0"/>
+      <!-- speaker grille -->
+      <g fill="#C9D3CC"><circle cx="43" cy="134" r="2"/><circle cx="51" cy="134" r="2"/><circle cx="59" cy="134" r="2"/><circle cx="67" cy="134" r="2"/></g>
+      <!-- antenna stub -->
+      <rect x="84" y="-22" width="10" height="26" rx="5" fill="#1F4D2B"/>
+    </g>
+    <!-- mounting screws -->
+    <g fill="#B9AE9F"><circle cx="422" cy="182" r="3"/><circle cx="508" cy="182" r="3"/></g>
+    <!-- label -->
+    <g transform="translate(384 410)" filter="url(#soft)" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-weight="700">
+      <rect width="162" height="40" rx="12" fill="#FFFFFF"/>
+      <circle cx="20" cy="20" r="6" fill="#7FB069"/>
+      <text x="34" y="26" font-size="14" fill="#1F4D2B">Wall-mounted hub</text>
+    </g>
+
+    <!-- link hub to phone -->
+    <path d="M500 176 C540 140 580 150 610 170" fill="none" stroke="#1F4D2B" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1s" repeatCount="indefinite"/></path>
+    <circle cx="500" cy="176" r="6" fill="#FFFFFF" stroke="#1F4D2B" stroke-width="3"/>
+
+    <!-- phone -->
+    <g transform="translate(596 96) rotate(4 90 166)" filter="url(#shadow)">
+      <rect x="0" y="0" width="180" height="332" rx="30" fill="url(#phone)"/>
+      <rect x="12" y="16" width="156" height="300" rx="20" fill="#F6F8F5"/>
+      <g clip-path="url(#screenClip)">
+        <!-- map -->
+        <rect x="12" y="16" width="156" height="300" fill="#E6EFE2"/>
+        <g stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round">
+          <path d="M0 230 C50 214 110 240 190 216"/>
+          <path d="M76 140 C86 200 70 260 90 330"/>
+          <path d="M120 120 L190 170"/>
+        </g>
+        <rect x="118" y="250" width="40" height="34" rx="6" fill="#CFE3C6"/>
+        <circle cx="90" cy="232" r="26" fill="#C2703D" opacity="0.15"/>
+        <path d="M90 196 c-12 0 -20 9 -20 19 c0 14 20 32 20 32 s20 -18 20 -32 c0 -10 -8 -19 -20 -19z" fill="#C2703D"/>
+        <circle cx="90" cy="215" r="7" fill="#FFFFFF"/>
+      </g>
+      <!-- notch -->
+      <rect x="66" y="22" width="48" height="8" rx="4" fill="#151C18"/>
+    </g>
+
+    <!-- SMS notification card (overlapping the phone) -->
+    <g transform="translate(548 150)" filter="url(#soft)"><animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.15;0.25;0.8;0.95;1" dur="5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" additive="sum" values="0 12;0 12;0 0;0 0;0 0;0 12" keyTimes="0;0.15;0.25;0.8;0.95;1" dur="5s" repeatCount="indefinite"/>
+      <rect width="210" height="92" rx="16" fill="#FFFFFF"/>
+      <rect x="14" y="16" width="36" height="36" rx="10" fill="#FBE7DA"/>
+      <path d="M22 26 h20 v13 h-12 l-6 5 v-5 h-2 z" fill="none" stroke="#C2703D" stroke-width="2.4" stroke-linejoin="round"/>
+      <g font-family="Calibri, 'Segoe UI', Arial, sans-serif">
+        <text x="62" y="32" font-size="15" font-weight="700" fill="#1E2A22">Fall alert</text>
+        <text x="62" y="50" font-size="12.5" fill="#5F6B63">SafePulse hub</text>
+      </g>
+      <rect x="14" y="64" width="150" height="8" rx="4" fill="#E9E1D7"/>
+      <rect x="14" y="64" width="96" height="8" rx="4" fill="#D9A27F"><animate attributeName="width" values="0;0;96;96" keyTimes="0;0.25;0.6;1" dur="5s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <!-- fall-detected chip near wearable -->
+    <g transform="translate(60 92)" filter="url(#soft)" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-weight="700"><animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -4;0 0" dur="4s" begin="0s" repeatCount="indefinite"/>
+      <rect width="174" height="48" rx="14" fill="#FFFFFF"/>
+      <rect x="12" y="12" width="24" height="24" rx="7" fill="#E8F1E3"/>
+      <path d="M18 30 l5 -8 l4 4 l6 -10" stroke="#3E7C59" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="46" y="30" font-size="15" fill="#1F4D2B">Fall detection</text>
+    </g>
+    <g transform="translate(66 440)" filter="url(#soft)" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-weight="700">
+      <rect width="150" height="48" rx="14" fill="#FFFFFF"/>
+      <rect x="12" y="12" width="24" height="24" rx="7" fill="#FBE7DA"/>
+      <circle cx="24" cy="24" r="6" fill="#C2703D"/>
+      <text x="46" y="30" font-size="15" fill="#1F4D2B">One-press SOS</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d">
+  <title id="t">EVDashboard clean energy permit dashboard</title>
+  <desc id="d">A browser window showing a town map with coloured pins for solar, EV charger and heat pump permits inside a dashed town boundary, with a side panel of category counters and a monthly bar chart. A floating card shows a weekly refresh status.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F7F1"/>
+      <stop offset="1" stop-color="#E4EEE1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D3E6CB"/>
+      <stop offset="1" stop-color="#D3E6CB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1F4D2B" opacity="0.10"/>
+    </pattern>
+    <linearGradient id="mapbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF2E6"/>
+      <stop offset="1" stop-color="#DCEAD5"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16"/>
+      <feOffset dy="18" result="b"/>
+      <feFlood flood-color="#1F4D2B" flood-opacity="0.18"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="6" result="b"/>
+      <feFlood flood-color="#1F4D2B" flood-opacity="0.16"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="pinShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/>
+      <feOffset dy="3" result="b"/>
+      <feFlood flood-color="#1E2A22" flood-opacity="0.25"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="800" height="560" rx="28"/></clipPath>
+    <clipPath id="mapClip"><rect x="62" y="122" width="430" height="356" rx="12"/></clipPath>
+    <g id="pS"><path d="M0 -26 c-9 0 -15 7 -15 14 c0 10 15 24 15 24 s15 -14 15 -24 c0 -7 -6 -14 -15 -14z" fill="#E09A2B"/><circle cx="0" cy="-12" r="5" fill="#FFFFFF"/></g>
+    <g id="pE"><path d="M0 -26 c-9 0 -15 7 -15 14 c0 10 15 24 15 24 s15 -14 15 -24 c0 -7 -6 -14 -15 -14z" fill="#2E8BC0"/><circle cx="0" cy="-12" r="5" fill="#FFFFFF"/></g>
+    <g id="pH"><path d="M0 -26 c-9 0 -15 7 -15 14 c0 10 15 24 15 24 s15 -14 15 -24 c0 -7 -6 -14 -15 -14z" fill="#C25B8E"/><circle cx="0" cy="-12" r="5" fill="#FFFFFF"/></g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="800" height="560" fill="url(#bg)"/>
+    <rect width="800" height="560" fill="url(#dots)"/>
+    <circle cx="400" cy="290" r="320" fill="url(#glow)"/>
+
+    <!-- browser window -->
+    <g filter="url(#shadow)">
+      <rect x="40" y="62" width="700" height="438" rx="20" fill="#FFFFFF"/>
+    </g>
+    <path d="M40 82 a20 20 0 0 1 20 -20 h660 a20 20 0 0 1 20 20 v26 h-700 z" fill="#F1F5EF"/>
+    <circle cx="66" cy="85" r="6" fill="#E8A598"/>
+    <circle cx="86" cy="85" r="6" fill="#F2C48D"/>
+    <circle cx="106" cy="85" r="6" fill="#A9C8A0"/>
+    <rect x="200" y="75" width="380" height="20" rx="10" fill="#FFFFFF" stroke="#D5DED3"/>
+    <rect x="216" y="82" width="150" height="6" rx="3" fill="#C9D6C5"/>
+
+    <!-- map panel -->
+    <g clip-path="url(#mapClip)">
+      <rect x="62" y="122" width="430" height="356" fill="url(#mapbg)"/>
+      <!-- blocks -->
+      <g fill="#FFFFFF" opacity="0.55">
+        <rect x="80" y="140" width="110" height="80" rx="8"/>
+        <rect x="80" y="246" width="110" height="96" rx="8"/>
+        <rect x="216" y="246" width="120" height="96" rx="8"/>
+        <rect x="80" y="368" width="110" height="96" rx="8"/>
+        <rect x="216" y="368" width="120" height="96" rx="8"/>
+        <rect x="362" y="368" width="120" height="96" rx="8"/>
+      </g>
+      <!-- park and water -->
+      <rect x="216" y="140" width="266" height="80" rx="10" fill="#C7DFBC"/>
+      <path d="M362 150 c30 -4 70 10 90 30 c14 16 -10 34 -40 30 c-36 -4 -64 -26 -50 -60z" fill="#BCD9E8"/>
+      <rect x="362" y="246" width="120" height="96" rx="8" fill="#FFFFFF" opacity="0.55"/>
+      <!-- roads -->
+      <g stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round">
+        <path d="M62 233 H492"/>
+        <path d="M62 355 H492"/>
+        <path d="M203 122 V478"/>
+        <path d="M349 233 V478"/>
+      </g>
+      <path d="M62 300 C150 280 260 320 492 270" stroke="#F6EAD5" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <!-- EJ area -->
+      <path d="M216 368 h120 v96 h-120 z" fill="#00CC6E" fill-opacity="0.16" stroke="#00B862" stroke-width="2.5"/>
+      <!-- town boundary -->
+      <path d="M78 150 L300 132 L476 160 L482 450 L300 470 L88 458 Z" fill="none" stroke="#1F4D2B" stroke-width="2.5" stroke-dasharray="9 7"/>
+      <!-- pins -->
+      <g filter="url(#pinShadow)">
+        <use href="#pS" x="150" y="196"/>
+        <use href="#pS" x="160" y="290"/>
+        <use href="#pS" x="260" y="300"/>
+        <use href="#pS" x="300" y="410"/>
+        <use href="#pS" x="420" y="300"/>
+        <use href="#pS" x="182" y="440"/>
+        <use href="#pS" x="430" y="420"/>
+        <use href="#pE" x="250" y="410"/>
+        <use href="#pE" x="400" y="210"/>
+        <use href="#pH" x="110" y="310"/>
+        <use href="#pH" x="310" y="290"/>
+        <use href="#pH" x="390" y="400"/>
+      </g>
+      <!-- zoom control -->
+      <rect x="76" y="136" width="28" height="56" rx="8" fill="#FFFFFF" stroke="#D5DED3"/>
+      <path d="M84 150 h12 M90 144 v12 M84 178 h12" stroke="#6366F1" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- side panel -->
+    <g font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-weight="700">
+      <rect x="512" y="122" width="208" height="20" rx="6" fill="none"/>
+      <rect x="512" y="126" width="110" height="10" rx="5" fill="#1F4D2B"/>
+      <!-- counters -->
+      <g>
+        <rect x="512" y="150" width="64" height="62" rx="12" fill="#FBEBD3"/>
+        <circle cx="528" cy="166" r="6" fill="#E09A2B"/>
+        <rect x="524" y="182" width="40" height="11" rx="5.5" fill="#E09A2B"/>
+        <rect x="584" y="150" width="64" height="62" rx="12" fill="#DDEEF7"/>
+        <circle cx="600" cy="166" r="6" fill="#2E8BC0"/>
+        <rect x="596" y="182" width="26" height="11" rx="5.5" fill="#2E8BC0"/>
+        <rect x="656" y="150" width="64" height="62" rx="12" fill="#F6E0EB"/>
+        <circle cx="672" cy="166" r="6" fill="#C25B8E"/>
+        <rect x="668" y="182" width="34" height="11" rx="5.5" fill="#C25B8E"/>
+      </g>
+      <!-- chart card -->
+      <rect x="512" y="226" width="208" height="160" rx="14" fill="#F6F9F5" stroke="#E2E9E0"/>
+      <rect x="526" y="240" width="80" height="8" rx="4" fill="#A9C8A0"/>
+      <g>
+        <rect x="528" y="330" width="14" height="38" rx="3" fill="#A9C8A0"/>
+        <rect x="550" y="316" width="14" height="52" rx="3" fill="#A9C8A0"/>
+        <rect x="572" y="322" width="14" height="46" rx="3" fill="#7FB069"/>
+        <rect x="594" y="300" width="14" height="68" rx="3" fill="#7FB069"/>
+        <rect x="616" y="306" width="14" height="62" rx="3" fill="#7FB069"/>
+        <rect x="638" y="284" width="14" height="84" rx="3" fill="#3E7C59"/>
+        <rect x="660" y="292" width="14" height="76" rx="3" fill="#3E7C59"/>
+        <rect x="682" y="266" width="14" height="102" rx="3" fill="#1F4D2B"/>
+      </g>
+      <path d="M526 370 H706" stroke="#D5DED3" stroke-width="2"/>
+      <!-- table rows -->
+      <g>
+        <rect x="512" y="400" width="208" height="28" rx="8" fill="#F6F9F5"/>
+        <circle cx="528" cy="414" r="5" fill="#E09A2B"/>
+        <rect x="542" y="410" width="100" height="8" rx="4" fill="#C9D6C5"/>
+        <rect x="512" y="434" width="208" height="28" rx="8" fill="#F6F9F5"/>
+        <circle cx="528" cy="448" r="5" fill="#C25B8E"/>
+        <rect x="542" y="444" width="80" height="8" rx="4" fill="#C9D6C5"/>
+      </g>
+    </g>
+
+    <!-- floating refresh card -->
+    <g transform="translate(540 470)" filter="url(#soft)" font-family="Calibri, 'Segoe UI', Arial, sans-serif">
+      <rect width="226" height="62" rx="16" fill="#1F4D2B"/>
+      <g transform="translate(32 31)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round">
+        <path d="M-10 -2 a10 10 0 0 1 17 -6"/>
+        <path d="M10 2 a10 10 0 0 1 -17 6"/>
+        <path d="M7 -14 V-7 H0"/>
+        <path d="M-7 14 V7 H0"/>
+      </g>
+      <text x="58" y="28" font-size="15" font-weight="700" fill="#FFFFFF">Weekly refresh</text>
+      <text x="58" y="46" font-size="12.5" fill="#CFE0CA">Checked and published</text>
+    </g>
+
+    <!-- floating legend chip -->
+    <g transform="translate(22 400)" filter="url(#soft)" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1F4D2B">
+      <rect width="132" height="96" rx="14" fill="#FFFFFF"/>
+      <circle cx="20" cy="24" r="6" fill="#E09A2B"/><text x="34" y="29">Solar</text>
+      <circle cx="20" cy="48" r="6" fill="#2E8BC0"/><text x="34" y="53">EV chargers</text>
+      <circle cx="20" cy="72" r="6" fill="#C25B8E"/><text x="34" y="77">Heat pumps</text>
+    </g>
+  </g>
+</svg>

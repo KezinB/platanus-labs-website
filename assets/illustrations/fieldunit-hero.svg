@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d">
+  <title id="t">SoilSense FieldUnit: a solar-powered soil and weather station in a field</title>
+  <desc id="d">A pole-mounted station on a block of farm soil, with a framed solar panel, a weatherproof enclosure with an antenna, a cup anemometer, a wind vane and a rain gauge. A soil probe, the same design as the SoilSense handheld probe, is pushed into the ground with its shaft at root depth, cabled to the station. Cards read Weather on site, Live readings, Solar powered and Soil at root depth.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F8F2"/>
+      <stop offset="1" stop-color="#E5EEE2"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grassTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8DBE76"/>
+      <stop offset="1" stop-color="#76AC61"/>
+    </linearGradient>
+    <linearGradient id="topsoil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A9744D"/>
+      <stop offset="1" stop-color="#966240"/>
+    </linearGradient>
+    <linearGradient id="subsoil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#875636"/>
+      <stop offset="1" stop-color="#6F4429"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B4329"/>
+      <stop offset="1" stop-color="#55341F"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D5873"/>
+      <stop offset="0.6" stop-color="#1E3F57"/>
+      <stop offset="1" stop-color="#173246"/>
+    </linearGradient>
+    <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A968F"/>
+      <stop offset="0.4" stop-color="#EEF2EF"/>
+      <stop offset="1" stop-color="#8A968F"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D1CC"/>
+      <stop offset="1" stop-color="#7F8B84"/>
+    </linearGradient>
+    <linearGradient id="encl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E1E9DF"/>
+    </linearGradient>
+    <linearGradient id="enclSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C5D0C7"/>
+      <stop offset="1" stop-color="#AEBBB1"/>
+    </linearGradient>
+    <linearGradient id="grip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#173B21"/>
+      <stop offset="0.45" stop-color="#2E6A3E"/>
+      <stop offset="1" stop-color="#1A4325"/>
+    </linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A65A2D"/>
+      <stop offset="0.45" stop-color="#D9864F"/>
+      <stop offset="1" stop-color="#A65A2D"/>
+    </linearGradient>
+    <linearGradient id="leafA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8CC27A"/>
+      <stop offset="1" stop-color="#5E9E5A"/>
+    </linearGradient>
+    <linearGradient id="leafB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3E7C59"/>
+      <stop offset="1" stop-color="#2B6339"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1F4D2B" opacity="0.08"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="12" result="b"/>
+      <feFlood flood-color="#1F4D2B" flood-opacity="0.20"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dy="5" result="b"/>
+      <feFlood flood-color="#1F4D2B" flood-opacity="0.15"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="2" dy="3" result="b"/>
+      <feFlood flood-color="#1E2A22" flood-opacity="0.22"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="800" height="560" rx="28"/></clipPath>
+    <clipPath id="front"><rect x="170" y="410" width="420" height="120"/></clipPath>
+    <g id="sprout">
+      <path d="M0 0 C 0 -14, 1 -24, 3 -34" fill="none" stroke="#2B6339" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M1 -18 C -12 -30, -26 -28, -30 -18 C -20 -10, -8 -10, 1 -18 Z" fill="url(#leafB)"/>
+      <path d="M3 -30 C 12 -46, 28 -48, 34 -38 C 26 -26, 12 -24, 3 -30 Z" fill="url(#leafA)"/>
+      <path d="M3 -30 C 14 -36, 22 -39, 30 -39" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="800" height="560" fill="url(#bg)"/>
+    <rect width="800" height="560" fill="url(#dots)"/>
+    <circle cx="450" cy="290" r="250" fill="url(#halo)"/>
+    <circle cx="450" cy="290" r="250" fill="none" stroke="#1F4D2B" stroke-opacity="0.07" stroke-width="2"/>
+    <circle cx="450" cy="290" r="190" fill="none" stroke="#1F4D2B" stroke-opacity="0.05" stroke-width="2"/>
+
+    <!-- soil block -->
+    <g filter="url(#shadow)">
+      <path d="M170 410 L590 410 L670 360 L250 360 Z" fill="url(#grassTop)"/>
+      <path d="M590 410 L670 360 L670 480 L590 530 Z" fill="url(#side)"/>
+      <rect x="170" y="410" width="420" height="120" fill="url(#subsoil)"/>
+    </g>
+    <g clip-path="url(#front)">
+      <path d="M170 410 H590 V462 C 520 470, 450 458, 380 466 S 240 460, 170 468 Z" fill="url(#topsoil)"/>
+      <rect x="170" y="410" width="420" height="7" fill="#5E9150"/>
+      <g fill="#5A3824" opacity="0.4">
+        <circle cx="200" cy="438" r="2.6"/><circle cx="262" cy="448" r="2"/><circle cx="450" cy="436" r="2.4"/>
+        <circle cx="540" cy="446" r="2"/><circle cx="300" cy="500" r="2.4"/><circle cx="500" cy="510" r="2.2"/>
+        <circle cx="420" cy="494" r="1.8"/><circle cx="220" cy="514" r="2"/><circle cx="570" cy="490" r="1.8"/>
+      </g>
+      <g fill="#E3C4A0" opacity="0.45">
+        <circle cx="236" cy="428" r="1.6"/><circle cx="480" cy="452" r="1.6"/><circle cx="360" cy="512" r="1.8"/>
+        <circle cx="260" cy="488" r="1.5"/><circle cx="548" cy="520" r="1.6"/>
+      </g>
+      <!-- roots -->
+      <g fill="none" stroke="#F1E2CC" stroke-opacity="0.8" stroke-width="1.6" stroke-linecap="round">
+        <path d="M240 417 C 238 440, 246 456, 240 482 M240 436 C 228 446, 222 456, 218 466 M241 446 C 254 456, 258 468, 262 476"/>
+        <path d="M530 417 C 532 440, 524 458, 530 484 M530 438 C 542 448, 546 458, 550 468 M529 450 C 518 460, 514 468, 510 476"/>
+      </g>
+      <!-- depth scale -->
+      <g stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.4">
+        <path d="M574 420 V520"/><path d="M568 420 H580 M570 445 H578 M568 470 H580 M570 495 H578 M568 520 H580"/>
+      </g>
+      <!-- probe shaft at root depth -->
+      <rect x="346" y="410" width="8" height="74" fill="url(#metal)"/>
+      <path d="M346 484 L350 494 L354 484 Z" fill="#8A968F"/>
+      <circle cx="350" cy="480" r="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="3 5"/>
+      <circle cx="350" cy="480" r="40" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="3 6"/>
+    </g>
+    <path d="M590 410 L670 360" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+
+    <!-- plants -->
+    <use href="#sprout" x="300" y="378"/>
+    <use href="#sprout" x="560" y="378"/>
+    <use href="#sprout" x="240" y="412"/>
+    <use href="#sprout" x="530" y="412"/>
+
+    <!-- station pole -->
+    <ellipse cx="450" cy="386" rx="26" ry="7" fill="#1F4D2B" opacity="0.22"/>
+    <path d="M430 380 h40 l-4 6 h-32 Z" fill="url(#metalH)"/>
+    <rect x="443" y="62" width="14" height="320" rx="3" fill="url(#metal)"/>
+    <rect x="441" y="58" width="18" height="6" rx="3" fill="#7F8B84"/>
+
+    <!-- crossarm, anemometer, vane -->
+    <rect x="372" y="88" width="160" height="7" rx="3.5" fill="url(#metalH)"/>
+    <rect x="440" y="84" width="20" height="15" rx="3" fill="#7F8B84"/>
+    <g transform="translate(386 88)">
+      <rect x="-2.5" y="-30" width="5" height="30" fill="url(#metal)"/>
+      <ellipse cx="0" cy="-32" rx="7" ry="3" fill="#5F6B63"/>
+      <g stroke="#5F6B63" stroke-width="2.2" stroke-linecap="round">
+        <path d="M0 -33 L-26 -38"/><path d="M0 -33 L24 -40"/><path d="M0 -33 L4 -26"/>
+      </g>
+      <path d="M-26 -45 a8 8 0 0 0 0 15 Z" fill="#FFFFFF" stroke="#5F6B63" stroke-width="1.8"/>
+      <path d="M24 -47 a8 8 0 0 1 0 15 Z" fill="#FFFFFF" stroke="#5F6B63" stroke-width="1.8"/>
+      <ellipse cx="5" cy="-24" rx="6" ry="4" fill="#FFFFFF" stroke="#5F6B63" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(518 88)">
+      <rect x="-2.5" y="-26" width="5" height="26" fill="url(#metal)"/>
+      <path d="M-28 -28 H20" stroke="#5F6B63" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M20 -36 L34 -28 L20 -20 Z" fill="#C2703D"/>
+      <path d="M-30 -38 L-18 -28 L-30 -18 Z" fill="#5F6B63"/>
+      <circle cx="0" cy="-28" r="3.5" fill="#5F6B63"/>
+    </g>
+
+    <!-- solar panel with frame and bracket -->
+    <g>
+      <path d="M443 172 L416 182 M443 214 L410 210" stroke="url(#metalH)" stroke-width="6" stroke-linecap="round"/>
+      <rect x="439" y="166" width="22" height="10" rx="2" fill="#7F8B84"/>
+      <rect x="439" y="208" width="22" height="10" rx="2" fill="#7F8B84"/>
+      <g filter="url(#lift)">
+        <path d="M250 146 L428 162 L410 242 L228 224 Z" fill="#C9D1CC"/>
+        <path d="M255 151 L422 166 L405 237 L234 220 Z" fill="url(#panel)"/>
+      </g>
+      <g stroke="#8DB2C8" stroke-opacity="0.38" stroke-width="1">
+        <path d="M296.75 154.75 L276.75 223.25 M338.5 158.5 L319.5 227.5 M380.25 162.25 L362.25 232.25"/>
+        <path d="M250.75 168.75 L418 183.6 M246.5 186.5 L413.75 201.2 M242.25 203.25 L409.5 218.4"/>
+      </g>
+      <path d="M255 151 L422 166 L405 237 L234 220 Z" fill="url(#glare)"/>
+    </g>
+
+    <!-- enclosure clamped to the pole -->
+    <g>
+      <rect x="440" y="248" width="20" height="8" rx="2" fill="#6F7B74"/>
+      <rect x="440" y="306" width="20" height="8" rx="2" fill="#6F7B74"/>
+      <g filter="url(#soft)">
+        <path d="M528 236 L536 230 V318 L528 326 Z" fill="url(#enclSide)"/>
+        <path d="M460 236 L468 230 H536 L528 236 Z" fill="#F4F7F3"/>
+        <rect x="460" y="236" width="68" height="90" rx="6" fill="url(#encl)" stroke="#B9C5BC" stroke-width="1.2"/>
+      </g>
+      <rect x="468" y="246" width="52" height="40" rx="5" fill="#1F4D2B"/>
+      <path d="M475 274 l8 -8 l7 5 l10 -12 l12 7" fill="none" stroke="#A9C8A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="476" cy="300" r="3.5" fill="#7FB069"/>
+      <rect x="486" y="297.5" width="26" height="5" rx="2.5" fill="#D5DED3"/>
+      <path d="M470 314 h48" stroke="#D5DED3" stroke-width="1.2"/>
+      <!-- antenna -->
+      <rect x="516" y="200" width="5" height="32" rx="2.5" fill="#1E2A22"/>
+      <circle cx="518.5" cy="200" r="3.5" fill="#1E2A22"/>
+      <g fill="none" stroke="#3E7C59" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+        <path d="M532 190 a16 16 0 0 1 0 22"/>
+        <path d="M542 182 a28 28 0 0 1 0 38"/>
+      </g>
+      <!-- cable glands -->
+      <rect x="474" y="326" width="10" height="7" rx="1.5" fill="#5F6B63"/>
+      <rect x="504" y="326" width="10" height="7" rx="1.5" fill="#5F6B63"/>
+    </g>
+    <!-- cables: enclosure to pole base, enclosure to rain gauge -->
+    <path d="M479 333 C 479 352, 462 356, 458 380" fill="none" stroke="#1E2A22" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M509 333 C 512 362, 560 360, 612 348" fill="none" stroke="#1E2A22" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- probe above the surface -->
+    <path d="M350 340 C 350 314, 394 312, 438 378" fill="none" stroke="#1E2A22" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="350" cy="411" rx="12" ry="3.5" fill="#3F2717" opacity="0.5"/>
+    <rect x="341" y="397" width="18" height="14" rx="3" fill="url(#collar)"/>
+    <rect x="339" y="336" width="22" height="64" rx="9" fill="url(#grip)"/>
+    <rect x="343" y="346" width="2.6" height="44" rx="1.3" fill="#FFFFFF" opacity="0.2"/>
+    <g stroke="#0F2A17" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round">
+      <path d="M344 362 h12 M344 368 h12 M344 374 h12"/>
+    </g>
+    <circle cx="350" cy="336" r="4" fill="#1E2A22"/>
+
+    <!-- rain gauge -->
+    <g transform="translate(622 300)">
+      <ellipse cx="0" cy="88" rx="12" ry="3.5" fill="#1F4D2B" opacity="0.22"/>
+      <rect x="-3" y="40" width="6" height="48" fill="url(#metal)"/>
+      <path d="M-15 6 H15 V40 a15 4 0 0 1 -30 0 Z" fill="url(#encl)" stroke="#B9C5BC" stroke-width="1.2"/>
+      <ellipse cx="0" cy="6" rx="15" ry="4.5" fill="#F4F7F3" stroke="#B9C5BC" stroke-width="1.2"/>
+      <ellipse cx="0" cy="6" rx="10" ry="2.8" fill="#5F6B63"/>
+      <rect x="-15" y="24" width="30" height="4" fill="#2B6339" opacity="0.85"/>
+    </g>
+
+    <!-- cards -->
+    <g font-family="Calibri, 'Segoe UI', Arial, sans-serif">
+      <g transform="translate(566 40)" filter="url(#soft)">
+        <rect width="200" height="58" rx="14" fill="#FFFFFF"/>
+        <rect x="12" y="13" width="32" height="32" rx="9" fill="#EEF4EC"/>
+        <path d="M19 26 h12 a3.5 3.5 0 1 0 -3.5 -3.5 M19 31 h17 a3.5 3.5 0 1 1 -3.5 3.5" fill="none" stroke="#2B6339" stroke-width="2" stroke-linecap="round"/>
+        <text x="56" y="26" font-size="14.5" font-weight="700" fill="#1F4D2B">Weather on site</text>
+        <text x="56" y="43" font-size="11.5" fill="#5F6B63">Wind, rain, air, sunlight</text>
+      </g>
+
+      <g transform="translate(590 140)" filter="url(#shadow)">
+        <rect width="178" height="128" rx="16" fill="#FFFFFF"/>
+        <text x="16" y="28" font-size="14" font-weight="700" fill="#1F4D2B">Live readings</text>
+        <circle cx="160" cy="23" r="4.5" fill="#7FB069"/>
+        <rect x="16" y="40" width="70" height="7" rx="3.5" fill="#EEF4EC"/><rect x="16" y="40" width="48" height="7" rx="3.5" fill="#3E7C59"/>
+        <rect x="94" y="40" width="68" height="7" rx="3.5" fill="#EEF4EC"/><rect x="94" y="40" width="30" height="7" rx="3.5" fill="#C2703D"/>
+        <path d="M16 104 C 34 96, 46 99, 62 88 S 92 76, 110 82 S 142 66, 162 70" fill="none" stroke="#3E7C59" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M16 104 C 34 96, 46 99, 62 88 S 92 76, 110 82 S 142 66, 162 70 V114 H16 Z" fill="#7FB069" opacity="0.16"/>
+        <path d="M16 114 H162" stroke="#D5DED3" stroke-width="1.2"/>
+      </g>
+
+      <g transform="translate(36 252)" filter="url(#soft)">
+        <rect width="176" height="58" rx="14" fill="#FFFFFF"/>
+        <rect x="12" y="13" width="32" height="32" rx="9" fill="#FBEBDF"/>
+        <circle cx="28" cy="29" r="5" fill="#C2703D"/>
+        <path d="M28 18 v3 M28 37 v3 M17 29 h3 M36 29 h3 M20.5 21.5 l2 2 M33.5 34.5 l2 2 M20.5 36.5 l2 -2 M33.5 23.5 l2 -2" stroke="#C2703D" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="56" y="26" font-size="14.5" font-weight="700" fill="#1F4D2B">Solar powered</text>
+        <text x="56" y="43" font-size="11.5" fill="#5F6B63">Runs on its own panel</text>
+      </g>
+
+      <g transform="translate(30 462)" filter="url(#soft)">
+        <rect width="212" height="58" rx="14" fill="#FFFFFF"/>
+        <rect x="12" y="13" width="32" height="32" rx="9" fill="#F3E7DC"/>
+        <path d="M22 21 h12 M28 21 v13 l-2 4" fill="none" stroke="#8A5A3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="56" y="26" font-size="14.5" font-weight="700" fill="#1F4D2B">Soil at root depth</text>
+        <text x="56" y="43" font-size="11.5" fill="#5F6B63">Moisture, salinity, pH, nutrients</text>
+      </g>
+    </g>
+    <path d="M242 490 C 280 490, 306 486, 322 482" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+  </g>
+</svg>
